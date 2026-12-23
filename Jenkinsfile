@@ -2,9 +2,21 @@ pipeline {
     agent any
 
     stages {
-        stage('Hello') {
+        stage('build') {
             steps {
-                echo "Building branch: ${env.BRANCH_NAME}"
+               echo "building the applocation ..."
+            }
+        }
+
+     stage('test') {
+            steps {
+                echo 'Hello Testing Jenkins Applications ... '
+            }
+        }
+
+     stage('deploy') {
+            steps {
+                echo 'Hello Deploy Node application ... '
             }
         }
     }
